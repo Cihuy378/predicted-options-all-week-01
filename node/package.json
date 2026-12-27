@@ -1,0 +1,1 @@
+{"description":"Long-dated deep-ITM options basket for predicted-options-all-week-01 on predicted.gg","name":"harbor-theta-shield","private":true,"scripts":{"basket":"node bot.mjs basket","bind":"node bind.mjs","loop":"node bot.mjs loop","status":"node bot.mjs status"},"type":"module","version":"1.0.0"}
